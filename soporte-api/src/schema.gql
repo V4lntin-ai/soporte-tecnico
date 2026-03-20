@@ -1,0 +1,70 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type Ticket {
+  id: ID!
+  id_usuario: String!
+  nombre_usuario: String!
+  correo: String!
+  telefono: String!
+  empresa: String!
+  producto: String!
+  version_producto: String!
+  sistema_operativo: String!
+  tipo_problema: String!
+  prioridad: String!
+  fecha_problema: String!
+  descripcion_problema: String!
+  acciones_realizadas: String!
+  fecha_creacion: DateTime!
+}
+
+"""
+A date-time string at UTC, such as 2019-12-03T09:54:33Z, compliant with the date-time format.
+"""
+scalar DateTime
+
+type Query {
+  ticket(id: ID!): Ticket!
+  tickets: [Ticket!]!
+}
+
+type Mutation {
+  createTicket(createTicketInput: CreateTicketInput!): Ticket!
+  updateTicket(updateTicketInput: UpdateTicketInput!): Ticket!
+  deleteTicket(id: String!): Boolean!
+}
+
+input CreateTicketInput {
+  id_usuario: String!
+  nombre_usuario: String!
+  correo: String!
+  telefono: String!
+  empresa: String!
+  producto: String!
+  version_producto: String!
+  sistema_operativo: String!
+  tipo_problema: String!
+  prioridad: String!
+  fecha_problema: String!
+  descripcion_problema: String!
+  acciones_realizadas: String!
+}
+
+input UpdateTicketInput {
+  id_usuario: String
+  nombre_usuario: String
+  correo: String
+  telefono: String
+  empresa: String
+  producto: String
+  version_producto: String
+  sistema_operativo: String
+  tipo_problema: String
+  prioridad: String
+  fecha_problema: String
+  descripcion_problema: String
+  acciones_realizadas: String
+  id: ID!
+}
